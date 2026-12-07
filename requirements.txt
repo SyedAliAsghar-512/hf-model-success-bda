@@ -1,0 +1,17 @@
+# Big Data Analytics (404) — Group 7 — pinned versions used to build and run this project (Python 3.10)
+huggingface_hub==2.6.0
+pandas==2.3.3
+numpy==2.2.6
+pyarrow==25.0.1
+matplotlib==3.10.9
+seaborn==0.13.2
+plotly==7.2.0
+kaleido==1.5.2
+scikit-learn==1.7.2
+joblib==1.6.0
+streamlit==1.65.0
+tqdm==4.70.1
+jupyter==1.1.1
+nbconvert==7.17.2
+nbformat==5.11.1
+ipykernel==7.3.0
