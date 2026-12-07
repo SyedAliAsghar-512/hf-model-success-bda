@@ -1,0 +1,147 @@
+{
+  "snapshot_date": "2026-12-07",
+  "scikit_learn_version": "1.7.2",
+  "features": {
+    "numeric": [
+      "model_age_days",
+      "num_tags",
+      "num_languages",
+      "num_datasets",
+      "arxiv_count",
+      "log_params",
+      "author_model_count"
+    ],
+    "binary": [
+      "has_base_model",
+      "is_quantized",
+      "is_org_author",
+      "has_license",
+      "is_gated",
+      "is_multilingual"
+    ],
+    "categorical": [
+      "pipeline_tag_grp",
+      "library_grp",
+      "license_clean",
+      "model_family"
+    ]
+  },
+  "popularity_threshold_downloads": 2979.0,
+  "classification": {
+    "test_metrics": {
+      "Logistic Regression": {
+        "accuracy": 0.7036,
+        "precision": 0.1972,
+        "recall": 0.6392,
+        "f1": 0.3014,
+        "roc_auc": 0.7426
+      },
+      "Random Forest": {
+        "accuracy": 0.8171,
+        "precision": 0.3213,
+        "recall": 0.745,
+        "f1": 0.4489,
+        "roc_auc": 0.8708
+      },
+      "HistGradientBoosting": {
+        "accuracy": 0.7795,
+        "precision": 0.283,
+        "recall": 0.7857,
+        "f1": 0.4161,
+        "roc_auc": 0.8668
+      },
+      "HistGradientBoosting (tuned)": {
+        "accuracy": 0.7794,
+        "precision": 0.2833,
+        "recall": 0.7882,
+        "f1": 0.4168,
+        "roc_auc": 0.8705
+      }
+    },
+    "best_model": "Random Forest",
+    "tuning_best_params": {
+      "model__min_samples_leaf": 20,
+      "model__max_leaf_nodes": 127,
+      "model__max_iter": 200,
+      "model__learning_rate": 0.03,
+      "model__l2_regularization": 0.0
+    },
+    "tuning_best_cv_roc_auc": 0.8536833442562716,
+    "cv_5fold": {
+      "roc_auc": {
+        "mean": 0.8694564074017542,
+        "std": 0.004263817728834216
+      },
+      "f1": {
+        "mean": 0.4452066660332824,
+        "std": 0.005460796498112595
+      },
+      "recall": {
+        "mean": 0.730767123555139,
+        "std": 0.008102163765497243
+      },
+      "precision": {
+        "mean": 0.3201235735861919,
+        "std": 0.004451480967498812
+      }
+    }
+  },
+  "regression": {
+    "test_metrics": {
+      "Linear Regression": {
+        "R2": 0.1204,
+        "MAE": 0.9882,
+        "RMSE": 1.3861,
+        "typical error factor (e^MAE)": 2.69
+      },
+      "Random Forest": {
+        "R2": 0.4008,
+        "MAE": 0.781,
+        "RMSE": 1.144,
+        "typical error factor (e^MAE)": 2.18
+      },
+      "HistGradientBoosting": {
+        "R2": 0.4014,
+        "MAE": 0.7903,
+        "RMSE": 1.1434,
+        "typical error factor (e^MAE)": 2.2
+      }
+    },
+    "best_model": "HistGradientBoosting"
+  },
+  "clustering": {
+    "k": 5,
+    "silhouette_by_k": {
+      "2": 0.274216197853277,
+      "3": 0.25841013834937415,
+      "4": 0.2605182614374749,
+      "5": 0.21703648120221375,
+      "6": 0.2324504837153854,
+      "7": 0.23907984748704755,
+      "8": 0.2519619252005419,
+      "9": 0.25122600644439597,
+      "10": 0.25324723810083677
+    },
+    "cluster_names": {
+      "0": "Licensed quantized re-uploads",
+      "1": "Big-org flagships & infrastructure",
+      "2": "Paper-backed research models",
+      "3": "Legacy small originals",
+      "4": "Unlicensed quantized copies"
+    },
+    "cluster_sizes": {
+      "0": 95330,
+      "1": 17656,
+      "2": 24566,
+      "3": 33263,
+      "4": 29180
+    }
+  },
+  "permutation_importance_top5": {
+    "author_model_count": 0.0631,
+    "model_age_days": 0.0546,
+    "library_grp": 0.044,
+    "pipeline_tag_grp": 0.0307,
+    "is_org_author": 0.0259
+  }
+}
