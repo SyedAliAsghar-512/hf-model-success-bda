@@ -83,7 +83,7 @@ Raw (API) ──► Cleaning ──► EDA ──► Modeling ──► Dashboar
 ### Locally
 
 ```bash
-git clone https://github.com/<your-github-username>/hf-model-success-bda.git
+git clone https://github.com/SyedAliAsghar-512/hf-model-success-bda.git
 cd hf-model-success-bda
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -98,11 +98,11 @@ Notebooks 02–05 read the saved parquet files and never call the API.
 
 | Notebook | Owner | Open |
 |---|---|---|
-| 01 Data collection | Syed Ali Asghar | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-github-username>/hf-model-success-bda/blob/main/notebooks/01_data_collection.ipynb) |
-| 02 Cleaning & preprocessing | Waniya Khan | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-github-username>/hf-model-success-bda/blob/main/notebooks/02_cleaning_preprocessing.ipynb) |
-| 03 EDA | Duaa Amna Durrani | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-github-username>/hf-model-success-bda/blob/main/notebooks/03_eda.ipynb) |
-| 04 Modeling | Syed Ali Asghar | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-github-username>/hf-model-success-bda/blob/main/notebooks/04_modeling.ipynb) |
-| 05 Dashboard in Colab | Duaa Amna Durrani | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-github-username>/hf-model-success-bda/blob/main/notebooks/05_dashboard_colab.ipynb) |
+| 01 Data collection | Syed Ali Asghar | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SyedAliAsghar-512/hf-model-success-bda/blob/main/notebooks/01_data_collection.ipynb) |
+| 02 Cleaning & preprocessing | Waniya Khan | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SyedAliAsghar-512/hf-model-success-bda/blob/main/notebooks/02_cleaning_preprocessing.ipynb) |
+| 03 EDA | Duaa Amna Durrani | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SyedAliAsghar-512/hf-model-success-bda/blob/main/notebooks/03_eda.ipynb) |
+| 04 Modeling | Syed Ali Asghar | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SyedAliAsghar-512/hf-model-success-bda/blob/main/notebooks/04_modeling.ipynb) |
+| 05 Dashboard in Colab | Duaa Amna Durrani | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SyedAliAsghar-512/hf-model-success-bda/blob/main/notebooks/05_dashboard_colab.ipynb) |
 
 Notebook 05 starts the Streamlit app inside Colab and opens a public link through a Cloudflare quick tunnel
 (or localtunnel as a fallback).
