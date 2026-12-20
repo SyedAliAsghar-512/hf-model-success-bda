@@ -137,6 +137,9 @@ Notebook 05 starts the Streamlit app inside Colab and opens a public link throug
 
 ## Dashboard
 
+**Live dashboard:** https://hf-model-success.streamlit.app (Streamlit Community Cloud; dependencies in
+`dashboard/requirements.txt`)
+
 `streamlit run dashboard/app.py` → six tabs (Overview, Trends, Ecosystem, Model Insights, Popularity Predictor,
 Recommendations) with sidebar filters for task, library, license, creation year and organisation vs individual.
 
